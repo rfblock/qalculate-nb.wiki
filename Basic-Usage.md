@@ -59,7 +59,7 @@ The toolbox is a collection of user-generated equations. To open the toolbox, cl
 
 When creating a formula, it will first prompt you for the formula. Then, it will prompt you for the name of the formula. You can then access the formula by clicking on it, which will copy it. You can then paste this into your cells with <kbd>Ctrl</kbd>+<kbd>v</kbd>
 
-## Saving and Printing
+## File Management
 
 Your document is automatically saved. You can manually save to manage multiple files, as well as export to `.qnb` or PDF for sharing.
 
@@ -69,7 +69,6 @@ To export the document as a shareable file, press <kbd>Ctrl</kbd>+<kbd>e</kbd> o
 
 To render the document as a PDF, press <kbd>Ctrl</kbd>+<kbd>p</kbd> or click on `File > Print` Note that documents will always be printed in light mode.
 
-## New and Open
-To create a new document, press <kbd>Ctrl</kbd>+<kbd>n</kbd> or click on `File > New`.
+To create a new document, press <kbd>Alt</kbd>+<kbd>n</kbd> or click on `File > New`.
 
 To open a document, press <kbd>Ctrl</kbd>+<kbd>o</kbd> or click on `File > Open`.
