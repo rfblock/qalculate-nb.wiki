@@ -1,5 +1,3 @@
-# Basic Usage
-
 [Qalculate! Notebook](https://qalc.steg.gy) is a Jupyter-notebook/Google Colab-like environment aimed towards engineers. Unlike most environments, the code ran is typeset math (similar to Desmos).
 
 A tutorial can be accessed in the top menu bar (`Help > Tutorial`).
