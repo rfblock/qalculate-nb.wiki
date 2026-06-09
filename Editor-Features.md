@@ -18,6 +18,10 @@ Cells can be removed by
  * Hovering over a cell and clicking the trash can
  * Selecting a cell and pressing <kbd>d</kbd> in command mode
 
+To undo any of these changes, press <kbd>z</kbd> or click `Edit > Undo` in the menu bar.
+
+To redo any of these changes, press <kbd>Ctrl</kbd>+<kbd>y</bkd> or click `Edit > Redo`.
+
 ## File Management
 
 Cells are contained in a structure called a document. By default documents are saved to a local database on your computer. Documents can be exported as a shareable file (`.qnb`) or as a printed document such as PDF. All document actions can be found under the `File` drop-down in the menu bar
