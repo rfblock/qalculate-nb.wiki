@@ -20,7 +20,7 @@ Cells can be removed by
 
 To undo any of these changes, press <kbd>z</kbd> or click `Edit > Undo` in the menu bar.
 
-To redo any of these changes, press <kbd>Ctrl</kbd>+<kbd>y</bkd> or click `Edit > Redo`.
+To redo any of these changes, press <kbd>Ctrl</kbd>+<kbd>y</kbd> or click `Edit > Redo`.
 
 ## File Management
 
